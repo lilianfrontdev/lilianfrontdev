@@ -1,94 +1,105 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7FB9E6,50:D6BEEA,100:F4D77A&height=180&section=header&text=hey,%20I%27m%20Lilian%20✦&fontSize=36&fontColor=fff&fontAlignY=38&desc=front-end%20dev%20·%20ui/ux%20designer%20·%20cs%20student&descAlignY=58&descSize=16&descColor=fff" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=130&section=header&text=Lilian%20Borsoi.&fontSize=44&fontColor=50583C&fontAlignY=35&desc=Full%20Stack%20Development%20%C2%B7%20Applied%20AI%20%C2%B7%20Product%20Design&descSize=15&descAlignY=72" width="100%" alt="Lilian Borsoi" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E8C5C8&height=4" width="100%" alt="" />
 
 </div>
 
----
-
-<div align="center">
-
-### ✦ about me
-
 </div>
-
-I'm a **Front-End Developer** with a strong foundation in React, JavaScript, and TypeScript — and I don't just write code, I craft experiences. My background in **UI/UX Design** lets me think holistically: from pixel to architecture, from feel to function.
-
-Currently pursuing a degree in **Computer Science**, I'm always expanding my stack — diving deeper into **automation**, **AI integrations**, and mobile development with **React Native**. I care deeply about clean interfaces, usable products, and elegant solutions.
-
----
-
-<div align="center">
-
-### ✦ tech stack
-
-</div>
-
-<div align="center">
-
-**Front-End**
-
-![React](https://img.shields.io/badge/React-%237FB9E6.svg?style=for-the-badge&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-%237FB9E6.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F4D77A.svg?style=for-the-badge&logo=javascript&logoColor=555)
-![HTML5](https://img.shields.io/badge/HTML5-%23FF8F45.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%23D6BEEA.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-**Back-End**
-
-![Node.js](https://img.shields.io/badge/Node.js-%23B7C96A.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-%23F98BA9.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-
-**Data & Tools**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%237FB9E6.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23FF8F45.svg?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%237FB9E6.svg?style=for-the-badge&logo=docker&logoColor=white)
-
-**Design & Automation**
-
-![Figma](https://img.shields.io/badge/Figma-%23F98BA9.svg?style=for-the-badge&logo=figma&logoColor=white)
-![OpenAI](https://img.shields.io/badge/AI%20%2F%20LLMs-%23F4D77A.svg?style=for-the-badge&logo=openai&logoColor=555)
-
-</div>
-
----
-
-<div align="center">
-
-### ✦ currently
-
-</div>
-
-<div align="center">
-
-| 🎓 | Studying **Computer Science** |
-|---|---|
-| 📱 | Learning **React Native** for mobile |
-| 🤖 | Building **automations & AI-powered** tools |
-| 🎨 | Always exploring **interface design** |
-| 🌍 | Fluent in **English** · Native in **Portuguese** |
-
-</div>
-
----
-
-<div align="center">
-
-</div>
-
-
-<div align="center">
-
-### ✦ let's connect
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%237FB9E6.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lilian-borsoi-604221225/)
-[![Email](https://img.shields.io/badge/Email-%23F98BA9.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:liliaborsoi1@gmail.com)
+### <img src="https://img.shields.io/badge/01-E8C5C8?style=flat-square" alt="01" /> &nbsp; About me
+
+Software Developer and Computer Science undergraduate focused on building digital products through **software engineering, applied artificial intelligence, and user-centered design**.
+
+My approach combines analytical thinking, technical consistency, and a product-oriented perspective.
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F4D77A,50:F98BA9,100:FF8F45&height=100&section=footer" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E8C5C8&height=2" width="100%" alt="" />
+
+### <img src="https://img.shields.io/badge/02-E8C5C8?style=flat-square" alt="02" /> &nbsp; Technical stack
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-50583C?style=flat-square&logo=react&logoColor=FAF8F4)
+![TypeScript](https://img.shields.io/badge/TypeScript-50583C?style=flat-square&logo=typescript&logoColor=FAF8F4)
+![JavaScript](https://img.shields.io/badge/JavaScript-50583C?style=flat-square&logo=javascript&logoColor=FAF8F4)
+![HTML5](https://img.shields.io/badge/HTML5-50583C?style=flat-square&logo=html5&logoColor=FAF8F4)
+![CSS3](https://img.shields.io/badge/CSS3-50583C?style=flat-square&logo=css&logoColor=FAF8F4)
+![MUI](https://img.shields.io/badge/Material_UI-50583C?style=flat-square&logo=mui&logoColor=FAF8F4)
+![Vite](https://img.shields.io/badge/Vite-50583C?style=flat-square&logo=vite&logoColor=FAF8F4)
+
+**Backend & Databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-E5D8C3?style=flat-square&logo=node.js&logoColor=34382E)
+![NestJS](https://img.shields.io/badge/NestJS-E5D8C3?style=flat-square&logo=nestjs&logoColor=34382E)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-E5D8C3?style=flat-square&logo=postgresql&logoColor=34382E)
+![Supabase](https://img.shields.io/badge/Supabase-E5D8C3?style=flat-square&logo=supabase&logoColor=34382E)
+![REST APIs](https://img.shields.io/badge/REST_APIs-E5D8C3?style=flat-square)
+
+**AI & Automation**
+
+![Generative AI](https://img.shields.io/badge/Generative_AI-E8C5C8?style=flat-square)
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-E8C5C8?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-E8C5C8?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-E8C5C8?style=flat-square&logo=n8n&logoColor=34382E)
+
+**Mobile Development**
+
+![React Native](https://img.shields.io/badge/React_Native-50583C?style=flat-square&logo=react&logoColor=FAF8F4)
+![Expo](https://img.shields.io/badge/Expo-50583C?style=flat-square&logo=expo&logoColor=FAF8F4)
+
+**Design & Tools**
+
+![Figma](https://img.shields.io/badge/Figma-E5D8C3?style=flat-square&logo=figma&logoColor=34382E)
+![Git](https://img.shields.io/badge/Git-E5D8C3?style=flat-square&logo=git&logoColor=34382E)
+![GitHub](https://img.shields.io/badge/GitHub-E5D8C3?style=flat-square&logo=github&logoColor=34382E)
+![Docker](https://img.shields.io/badge/Docker-E5D8C3?style=flat-square&logo=docker&logoColor=34382E)
+![Vercel](https://img.shields.io/badge/Vercel-E5D8C3?style=flat-square&logo=vercel&logoColor=34382E)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E8C5C8&height=2" width="100%" alt="" />
+
+### <img src="https://img.shields.io/badge/03-E8C5C8?style=flat-square" alt="03" /> &nbsp; Areas of interest
+
+<img src="https://img.shields.io/badge/%E2%80%8B-50583C?style=flat-square" alt="" /> &nbsp; **Software Engineering & Architecture**  
+&nbsp;&nbsp;&nbsp;&nbsp; Building maintainable and well-structured systems.
+
+<img src="https://img.shields.io/badge/%E2%80%8B-E8C5C8?style=flat-square" alt="" /> &nbsp; **Applied Artificial Intelligence**  
+&nbsp;&nbsp;&nbsp;&nbsp; Connecting intelligent systems to real-world challenges.
+
+<img src="https://img.shields.io/badge/%E2%80%8B-E5D8C3?style=flat-square" alt="" /> &nbsp; **Neural Networks & Deep Learning**  
+&nbsp;&nbsp;&nbsp;&nbsp; Exploring how machines learn and interpret information.
+
+<img src="https://img.shields.io/badge/%E2%80%8B-50583C?style=flat-square" alt="" /> &nbsp; **Intelligent Automation**  
+&nbsp;&nbsp;&nbsp;&nbsp; Simplifying complexity through technology.
+
+<img src="https://img.shields.io/badge/%E2%80%8B-E8C5C8?style=flat-square" alt="" /> &nbsp; **Product Design & Human-Computer Interaction**  
+&nbsp;&nbsp;&nbsp;&nbsp; Understanding the relationship between people and technology.
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E8C5C8&height=2" width="100%" alt="" />
+
+### <img src="https://img.shields.io/badge/04-E8C5C8?style=flat-square" alt="04" /> &nbsp; Beyond the code
+
+Curious about technology, literature, philosophy, and the ways they intersect.
+
+I enjoy exploring ideas, questioning assumptions, and understanding the human experience behind the things we build.
+
+<br/>
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-50583C?style=flat-square&logo=linkedin&logoColor=FAF8F4)](https://www.linkedin.com/in/lilian-borsoi-604221225/)
+[![Email](https://img.shields.io/badge/Email-E8C5C8?style=flat-square&logo=gmail&logoColor=34382E)](mailto:lilianborsoi1@gmail.com)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=50583C&height=6&section=footer" width="100%" alt="" />
 
 </div>
