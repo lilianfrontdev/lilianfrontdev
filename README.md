@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=130&section=header&text=Lilian%20Borsoi.&fontSize=44&fontColor=50583C&fontAlignY=35&desc=Full%20Stack%20Development%20%C2%B7%20Applied%20AI%20%C2%B7%20Product%20Design&descSize=15&descAlignY=72" width="100%" alt="Lilian Borsoi" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=80&section=header&text=Full%20Stack%20Development%20%C2%B7%20Applied%20AI%20%C2%B7%20Product%20Design&fontSize=24&fontColor=50583C&fontAlignY=50" width="100%" alt="Full Stack Development · Applied AI · Product Design" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=E8C5C8&height=4" width="100%" alt="" />
 
